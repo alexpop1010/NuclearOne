@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.tapp.nuclearone"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.tapp.nuclearone"
